@@ -13,7 +13,7 @@
 
 <br/>
 
-# Vatsaly Shukla
+---
 
 **Computer Science Engineer • AI / ML & Gen AI Developer • Cloud & DevOps**
 
