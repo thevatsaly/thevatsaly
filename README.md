@@ -23,10 +23,6 @@
 
 </div>
 
----
-
-> *"What is dead may never die, but code must always evolve."*
-
 ## 🐉 The Heir of Dragonstone | About Me
 
 Hello! I'm **Vatsaly Shukla**, a Computer Science Engineering graduate passionate about full-stack development, Artificial Intelligence, Machine Learning, Generative AI, and cloud infrastructure.
@@ -43,9 +39,9 @@ Hello! I'm **Vatsaly Shukla**, a Computer Science Engineering graduate passionat
 
 | Project | Description | Technologies |
 |---|---|---|
-| 🤖 **AI Chat Application** | Real-time Gen AI chat application with messaging, authentication, and long-term memory exploration. | React, Node.js, Express, MongoDB, Socket.io, OpenAI API |
-| 🎨 **AI Text-to-Image Generator** | Generate images from text prompts using Generative AI diffusion models. | Python, Gradio, Hugging Face Diffusers |
-| 🍕 **Pizza Sales Monitor** | SQL-based sales analysis to explore business performance and revenue insights. | SQL, Data Analysis |
+| **AI Chat Application** | Real-time Gen AI chat application with messaging, authentication, and long-term memory exploration. | React, Node.js, Express, MongoDB, Socket.io, OpenAI API |
+| **AI Text-to-Image Generator** | Generate images from text prompts using Generative AI diffusion models. | Python, Gradio, Hugging Face Diffusers |
+| **Pizza Sales Monitor** | SQL-based sales analysis to explore business performance and revenue insights. | SQL, Data Analysis |
 
 ---
 
